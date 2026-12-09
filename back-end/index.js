@@ -8,7 +8,12 @@ const routes = require('./routes');
 const serverName = express();
 
 serverName.use(express.json());
-serverName.use(cors());
+serverName.use(
+  cors({
+    origin: ['http://localhost:5173', 'https://shoezo.vercel.app'],
+    credentials: true,
+  })
+);
 serverName.use(routes);
 
 serverName.get('/student', (req, res) => {
