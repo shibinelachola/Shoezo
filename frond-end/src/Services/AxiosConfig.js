@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const axiosInstance = axios.create({
-  baseURL: ' https://shoezo-fs8c.onrender.com',
+  baseURL: import.meta.env.VITE_API_URL,
 });
 
 export default axiosInstance;
