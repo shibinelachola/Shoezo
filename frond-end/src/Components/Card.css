@@ -1,0 +1,85 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Product Card */
+.card {
+  width: 280px;
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #eaeae7;
+  border-radius: 18px;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+  transition: all 0.35s ease;
+  cursor: pointer;
+}
+
+/* Card Hover */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.09);
+  border-color: #a5b5a8;
+}
+
+/* Product Image */
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #f7f7f5;
+  transition: transform 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+/* Product Name */
+.card h3 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #171717;
+  margin: 20px 0 8px;
+}
+
+/* Product Price */
+.card p {
+  font-size: 17px;
+  font-weight: 600;
+  color: #71899a;
+  margin: 0 0 18px;
+}
+
+/* Add to Cart Button */
+.card button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: #171717;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.card button:hover {
+  background: #71899a;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .card {
+    width: 100%;
+    max-width: 320px;
+    box-sizing: border-box;
+  }
+
+  .card img {
+    height: 200px;
+  }
+}

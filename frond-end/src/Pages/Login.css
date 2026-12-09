@@ -1,0 +1,148 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.auth-container {
+  display: flex;
+  min-height: 100vh;
+  background: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.auth-left {
+  width: 50%;
+  background:
+    linear-gradient(rgba(30, 10, 50, 0.55), rgba(30, 10, 50, 0.55)),
+    url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200')
+    center/cover no-repeat;
+  display: flex;
+  align-items: flex-end;
+  padding: 60px;
+}
+
+.auth-overlay {
+  color: white;
+  max-width: 420px;
+}
+
+.auth-overlay h1 {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.auth-overlay p {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.auth-right {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.auth-form {
+  width: 100%;
+  max-width: 420px;
+}
+
+.auth-form h2 {
+  font-size: 34px;
+  color: #17121f;
+  margin-bottom: 10px;
+}
+
+.auth-subtitle {
+  color: #888;
+  margin-bottom: 35px;
+}
+
+.form-group {
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 9px;
+  color: #333;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.form-group input:focus {
+  border-color: #8b45d5;
+  box-shadow: 0 0 0 3px rgba(139, 69, 213, 0.1);
+}
+
+.form-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.form-options label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.form-options a {
+  color: #8741c8;
+  text-decoration: none;
+}
+
+.auth-button {
+  width: 100%;
+  padding: 15px;
+  background: #8741c8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-button:hover {
+  background: #6e2eaa;
+}
+
+.auth-switch {
+  text-align: center;
+  color: #777;
+  font-size: 14px;
+  margin-top: 25px;
+}
+
+.auth-switch a {
+  color: #8741c8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .auth-left {
+    display: none;
+  }
+
+  .auth-right {
+    width: 100%;
+    padding: 25px;
+  }
+}
