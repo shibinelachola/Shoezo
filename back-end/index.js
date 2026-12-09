@@ -9,7 +9,7 @@ const serverName = express();
 
 serverName.use(express.json());
 serverName.use(cors());
-serverName.use(routes)
+serverName.use(routes);
 
 serverName.get('/student', (req, res) => {
   try {
@@ -19,7 +19,7 @@ serverName.get('/student', (req, res) => {
   }
 });
 
-const port = 5000;
+const port = process.env.PORT || 5000;
 
 serverName.listen(port, () => {
   console.log(`server is running http://localhost:${port}`);
